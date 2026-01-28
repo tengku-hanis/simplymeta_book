@@ -1,0 +1,37 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  title: "SimplyMeta: Meta-Analysis for Non-R Users"
+  author: "Tengku Muhammad Hanis Bin Tengku Mokhtar, PhD"
+  date: today
+  date-format: "MMM D, YYYY"
+  cover-image: images/book_cover.png
+  favicon: images/thumbnail.png
+  chapters:
+    - index.qmd
+    - about.qmd
+    - intro.qmd
+    - terminology.qmd
+    - cont_ma.qmd
+    - binary_ma.qmd
+    - proportion.qmd
+    - outlier.qmd
+    - summary.qmd
+    - references.qmd
+
+bibliography: references.bib
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+  pdf:
+    documentclass: scrreprt
+
+editor: visual
+
+
+
